@@ -2,17 +2,17 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Taehun Jang
+title: "Taehun (Mark) Jang"
 first_name: Taehun
-middle_name:
+middle_name: "(Mark)"
 last_name: Jang
 contact_note: >
   Find my projects and code on GitHub.
 description: >
-  Mechanical engineering, robotics, and design portfolio of Taehun Jang.
+  Mechanical engineering, robotics, and design portfolio of Taehun (Mark) Jang.
 footer_text: >
   Powered by <a href="https://github.com/alshedivat/al-folio">al-folio</a> and GitHub Pages.
-keywords: mechanical engineering, robotics, mechanical design, CAD, Taehun Jang
+keywords: mechanical engineering, robotics, mechanical design, CAD, Taehun Jang, Mark Jang
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚙️
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
