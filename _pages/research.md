@@ -18,8 +18,7 @@ I am interested in bio-inspired legged robots, mechanical mechanisms, numerical 
 
 ## Current work
 
-- [MiniRHex Locomotion]({{ '/projects/minirhex-locomotion/' | relative_url }}) — C-shaped leg geometry and locomotion performance.
-- [Multi-Robot Cooperation]({{ '/projects/multi-robot-cooperation/' | relative_url }}) — ongoing exploration of physical cooperation between legged robots.
+- [MiniRHex Locomotion & Multi-Robot Cooperation]({{ '/projects/minirhex-locomotion/' | relative_url }}) — C-shaped leg design, locomotion performance, physical prototyping, and cooperation between identical legged robots.
 
 ## Publications
 
