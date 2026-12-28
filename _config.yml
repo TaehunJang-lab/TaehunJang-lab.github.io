@@ -11,7 +11,7 @@ contact_note: >
 description: >
   Mechanical engineering, robotics, and design portfolio of Taehun Jang.
 footer_text: >
-  © Taehun Jang. Powered by <a href="https://github.com/alshedivat/al-folio">al-folio</a> and GitHub Pages.
+  Powered by <a href="https://github.com/alshedivat/al-folio">al-folio</a> and GitHub Pages.
 keywords: mechanical engineering, robotics, mechanical design, CAD, Taehun Jang
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚙️
@@ -466,7 +466,7 @@ enable_cookie_consent: false # enables GDPR-compliant cookie consent dialog (htt
 enable_masonry: false
 enable_math: true # enables math typesetting (uses MathJax)
 enable_tooltips: false # enables automatic tooltip links generated for each section titles on pages and posts
-enable_darkmode: true # enables switching between light/dark modes
+enable_darkmode: false # keep the public portfolio in a simple light theme
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
 enable_project_categories: true # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
