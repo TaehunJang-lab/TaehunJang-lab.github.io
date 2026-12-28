@@ -22,12 +22,18 @@ Research interests: legged locomotion, robot mechanical design, simulation, and 
 
 ## Industry experience
 
-**Engineering internship — AEI, United States**  
-Summer 2026 · Engineering documentation, CAD drawings, bill of materials review, and electrical equipment project support.
+**Engineering internship — AEI, United States (Eaton vendor)**  
+June–August 2026
+
+- Used Eaton BidManager to support electrical equipment quotations and related documentation.
+- Reviewed CAD drawings, technical documents, and bills of materials (BOMs).
+- Participated in a business trip to the Hankook Tire manufacturing facility in Tennessee.
+- Assisted with wire termination, invoice and payment-related documentation, and customer inquiries.
 
 ## Technical interests and tools
 
 - CAD and mechanical design: CATIA, AutoCAD
+- Electrical equipment quotation tools: Eaton BidManager
 - Simulation and numerical methods: MuJoCo, MATLAB
 - Robotics: mechanism design, prototyping, and experimental evaluation
 
