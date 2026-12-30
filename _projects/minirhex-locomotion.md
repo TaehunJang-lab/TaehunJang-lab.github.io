@@ -6,6 +6,7 @@ description: Research based on CMU's open-source MiniRHex platform, including lo
 track: Robotics research
 importance: 1
 img: /assets/img/minirhex/motor-wiring.jpeg
+img_rotate: 90
 ---
 
 **Biorobotics Lab | Sejong University**

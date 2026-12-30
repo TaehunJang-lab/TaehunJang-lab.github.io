@@ -14,7 +14,9 @@ nav_order: 2
 {% for project in selected %}
 <a class="portfolio-card" href="{{ project.url | relative_url }}">
 {% if project.img %}
-  <img class="portfolio-image" src="{{ project.img | relative_url }}" alt="{{ project.title | escape }}" loading="lazy">
+  <div class="portfolio-image-frame{% if project.img_rotate == 90 %} portfolio-image-frame--rotated{% endif %}">
+    <img class="portfolio-image" src="{{ project.img | relative_url }}" alt="{{ project.title | escape }}" loading="lazy">
+  </div>
 {% endif %}
   <div class="portfolio-card-body">
     <span class="portfolio-type">{{ project.track }}</span>

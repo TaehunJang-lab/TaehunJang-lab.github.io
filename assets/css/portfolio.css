@@ -10,3 +10,7 @@
 .portfolio-card p{font-size:.98rem;line-height:1.6;margin:0 0 .4rem}
 .portfolio-link{font-size:.87rem;margin-top:auto;font-weight:600;color:var(--global-theme-color,#335d88)}
 @media(max-width:600px){.portfolio-grid{grid-template-columns:1fr}.portfolio-card-body{padding:20px}}
+
+/* Keep rotated portrait cover photos within the landscape card without cropping. */
+.portfolio-image-frame{width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;flex:none}
+.portfolio-image-frame--rotated .portfolio-image{position:absolute;left:50%;top:50%;width:56.25%;height:177.7778%;max-width:none;max-height:none;aspect-ratio:auto;object-fit:contain;transform:translate(-50%,-50%) rotate(90deg)}
