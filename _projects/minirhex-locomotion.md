@@ -39,4 +39,13 @@ The chassis and C-shaped legs were prepared in Bambu Studio for additive manufac
   <figcaption style="margin-top: 0.5rem;">Slicing preview: Bambu Lab H2S printing profile and toolpath preparation.</figcaption>
 </figure>
 
+### Motor Installation & Wiring
+
+Six DYNAMIXEL actuators were mounted on the 3D-printed chassis and connected to the OpenRB-150 controller as part of hardware integration. The motor ID labels support identification during assembly and subsequent testing.
+
+<figure style="margin: 1.5rem 0;">
+  <a href="{{ '/assets/img/minirhex/motor-wiring.jpeg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/motor-wiring.jpeg' | relative_url }}" alt="MiniRHex chassis with six numbered DYNAMIXEL motors wired to the OpenRB-150 controller" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
+  <figcaption style="margin-top: 0.5rem;">Motor installation and wiring: six actuators integrated with the controller on the printed chassis.</figcaption>
+</figure>
+
 [← Back to projects]({{ '/projects/' | relative_url }})
