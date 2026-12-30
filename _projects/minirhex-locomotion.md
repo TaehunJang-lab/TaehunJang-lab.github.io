@@ -5,6 +5,7 @@ permalink: /projects/minirhex-locomotion/
 description: Mechanical design, locomotion simulation, prototyping, and physical cooperation between legged robots.
 track: Robotics research
 importance: 1
+img: /assets/img/minirhex/motor-wiring.jpeg
 ---
 
 **Biorobotics Lab | Sejong University**
