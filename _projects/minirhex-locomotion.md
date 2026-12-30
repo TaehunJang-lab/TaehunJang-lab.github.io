@@ -2,7 +2,7 @@
 layout: page
 title: MiniRHex Locomotion & Multi-Robot Cooperation
 permalink: /projects/minirhex-locomotion/
-description: Mechanical design, locomotion simulation, prototyping, and physical cooperation between legged robots.
+description: Research based on CMU's open-source MiniRHex platform, including locomotion simulation, hardware prototyping, and physical cooperation.
 track: Robotics research
 importance: 1
 img: /assets/img/minirhex/motor-wiring.jpeg
@@ -12,11 +12,13 @@ img: /assets/img/minirhex/motor-wiring.jpeg
 
 ## Overview
 
-This research explores the locomotion and mobility of MiniRHex, a compact six-legged robot. The work combines mechanical design, simulation, physical prototyping, and experimental evaluation, with two closely related research directions.
+This research is based on **MiniRHex, an open-source hexapod platform developed by the Robomechanics Lab at Carnegie Mellon University (CMU)**. The current prototype uses CMU's published mechanical design; I have not developed an original robot design at this stage. My work focuses on reproducing and integrating the hardware, conducting locomotion simulations, and preparing experimental research on physical cooperation between robots.
 
-## Leg design and locomotion
+**Original platform:** [CMU MiniRHex project documentation](https://robomechanics.github.io/MiniRHex/) · [Open-source repository](https://github.com/robomechanics/MiniRHex)
 
-The first direction investigates how C-shaped leg geometry affects locomotion performance and terrain adaptability. Mechanical modeling and simulation are used to compare leg designs and establish a basis for experimental validation.
+## C-leg geometry and locomotion
+
+The first research direction investigates how variations in C-shaped leg geometry affect locomotion performance and terrain adaptability using modeling and simulation. The study builds on the existing MiniRHex platform and provides a basis for future physical experiments.
 
 ## Multi-robot cooperation
 
@@ -24,11 +26,11 @@ The ongoing second direction explores how identical legged robots can use on-dem
 
 ## Prototyping and experimental evaluation
 
-CAD models, hardware assembly, experimental methods, and approved research results will be added as the work progresses.
+The physical prototype is being assembled using the published open-source mechanical models. Hardware integration, experimental methods, and approved research results will be documented as the work progresses.
 
 ### 3D Printing & Fabrication
 
-The chassis and C-shaped legs were prepared in Bambu Studio for additive manufacturing. The sliced build was configured for a Bambu Lab H2S using PLA, a 0.20 mm layer height, and 15% infill.
+The open-source chassis and C-shaped leg models were prepared in Bambu Studio for additive manufacturing. The sliced build was configured for a Bambu Lab H2S using PLA, a 0.20 mm layer height, and 15% infill.
 
 <figure style="margin: 1.5rem 0;">
   <a href="{{ '/assets/img/minirhex/print-preparation.webp' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/print-preparation.webp' | relative_url }}" alt="MiniRHex chassis and C-shaped legs arranged on the build plate in Bambu Studio" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
@@ -48,5 +50,9 @@ Six DYNAMIXEL actuators were mounted on the 3D-printed chassis and connected to 
   <a href="{{ '/assets/img/minirhex/motor-wiring.jpeg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/motor-wiring.jpeg' | relative_url }}" alt="MiniRHex chassis with six numbered DYNAMIXEL motors wired to the OpenRB-150 controller" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
   <figcaption style="margin-top: 0.5rem;">Motor installation and wiring: six actuators integrated with the controller on the printed chassis.</figcaption>
 </figure>
+
+## Original platform reference
+
+Barragan, M., Flowers, N., & Johnson, A. M. (2018). *MiniRHex: A Small, Open-source, Fully Programmable Walking Hexapod.* Robotics: Science and Systems Workshop on Design and Control of Small Legged Robots.
 
 [← Back to projects]({{ '/projects/' | relative_url }})
