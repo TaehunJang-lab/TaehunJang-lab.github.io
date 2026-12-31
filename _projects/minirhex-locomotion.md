@@ -42,6 +42,19 @@ The open-source chassis and C-shaped leg models were prepared in Bambu Studio fo
   <figcaption style="margin-top: 0.5rem;">Slicing preview: Bambu Lab H2S printing profile and toolpath preparation.</figcaption>
 </figure>
 
+The physical print was followed by inspection and preparation of the open-source chassis and leg components for assembly.
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem; margin: 1.5rem 0;">
+  <figure style="margin: 0;">
+    <a href="{{ '/assets/img/minirhex/printer-build-plate.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/printer-build-plate.jpg' | relative_url }}" alt="Printed MiniRHex chassis and curved leg components on the Bambu Lab printer build plate, with loose filament visible" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
+    <figcaption style="margin-top: 0.5rem;">Fabrication: chassis and leg parts on the printer build plate before cleanup.</figcaption>
+  </figure>
+  <figure style="margin: 0;">
+    <a href="{{ '/assets/img/minirhex/printed-chassis-and-legs.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/printed-chassis-and-legs.jpg' | relative_url }}" alt="Gray 3D-printed CMU MiniRHex chassis and separate C-shaped legs arranged on a workbench" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
+    <figcaption style="margin-top: 0.5rem;">Printed mechanical components laid out for inspection and assembly.</figcaption>
+  </figure>
+</div>
+
 ### Motor Installation & Wiring
 
 Six DYNAMIXEL actuators were mounted on the 3D-printed chassis and connected to the OpenRB-150 controller as part of hardware integration. The motor ID labels support identification during assembly and subsequent testing.
