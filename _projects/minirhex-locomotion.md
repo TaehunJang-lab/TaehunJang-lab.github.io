@@ -5,8 +5,8 @@ permalink: /projects/minirhex-locomotion/
 description: Research based on CMU's open-source MiniRHex platform, including locomotion simulation, hardware prototyping, and physical cooperation.
 track: Robotics research
 importance: 1
-img: /assets/img/minirhex/motor-wiring.jpeg
-img_rotate: 90
+img: /assets/img/minirhex/prototype-assembly.jpg
+img_fit: portrait-lower
 ---
 
 **Biorobotics Lab | Sejong University**

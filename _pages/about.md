@@ -20,7 +20,7 @@ I am a mechanical engineering undergraduate at Sejong University in Seoul, South
 {% for project in selected %}
 <a class="portfolio-card" href="{{ project.url | relative_url }}">
 {% if project.img %}
-  <div class="portfolio-image-frame{% if project.img_rotate == 90 %} portfolio-image-frame--rotated{% endif %}">
+  <div class="portfolio-image-frame{% if project.img_rotate == 90 %} portfolio-image-frame--rotated{% elsif project.img_fit == 'portrait-lower' %} portfolio-image-frame--portrait{% endif %}">
     <img class="portfolio-image" src="{{ project.img | relative_url }}" alt="{{ project.title | escape }}" loading="lazy">
   </div>
 {% endif %}
