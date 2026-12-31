@@ -28,20 +28,6 @@ The ongoing second direction explores how identical legged robots can use on-dem
 
 The physical prototype's mechanical body has been assembled using the published open-source mechanical models. Subsequent system integration, experimental methods, and approved research results will be documented as the work progresses.
 
-### 3D Assembly & Exploded Views
-
-Based on CMU's open-source MiniRHex platform, these 3D visualizations document the planned hardware arrangement and the relationship between mechanical, control, and power components. The illustrations are assembly and integration references, not a validated electrical design or evidence of completed installation or functional testing.
-
-<figure style="margin: 1.5rem 0;">
-  <a href="{{ '/assets/img/minirhex/assembly-visualization.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/assembly-visualization.png' | relative_url }}" alt="Interactive 3D assembled MiniRHex representation showing six C-legs, numbered XL330-M077 actuators, an OpenRB-150, planned battery, UBEC, and illustrative wiring" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
-  <figcaption style="margin-top: 0.5rem;">Assembly view: illustrative arrangement of the mechanical components, controller, power supply, and wiring.</figcaption>
-</figure>
-
-<figure style="margin: 1.5rem 0;">
-  <a href="{{ '/assets/img/minirhex/exploded-visualization.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/exploded-visualization.png' | relative_url }}" alt="Exploded 3D MiniRHex representation separating the chassis, six motors, six C-shaped legs, controller, battery, and power regulator" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
-  <figcaption style="margin-top: 0.5rem;">Exploded view: component locations and assembly relationships for the planned hardware configuration.</figcaption>
-</figure>
-
 ### 3D Printing & Fabrication
 
 The open-source chassis and C-shaped leg models were prepared in Bambu Studio for additive manufacturing. The sliced build was configured for a Bambu Lab H2S using PLA, a 0.20 mm layer height, and 15% infill.
@@ -90,6 +76,20 @@ The printed chassis, C-shaped legs, and six DYNAMIXEL actuators have been mechan
 <figure style="margin: 1.5rem 0;">
   <a href="{{ '/assets/img/minirhex/body-assembly-02.jpeg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/body-assembly-02.jpeg' | relative_url }}" alt="Landscape view of the MiniRHex body with C-shaped legs, DYNAMIXEL actuators, and bundled wiring" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
   <figcaption style="margin-top: 0.5rem;">Completed mechanical body assembly, viewed from the side.</figcaption>
+</figure>
+
+### 3D Assembly & Exploded Views
+
+Based on CMU's open-source MiniRHex platform, these 3D visualizations document the planned hardware arrangement and the relationship between mechanical, control, and power components. The illustrations are assembly and integration references, not a validated electrical design or evidence of completed installation or functional testing.
+
+<figure style="margin: 1.5rem 0;">
+  <a href="{{ '/assets/img/minirhex/assembly-visualization.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/assembly-visualization.png' | relative_url }}" alt="Interactive 3D assembled MiniRHex representation showing six C-legs, numbered XL330-M077 actuators, an OpenRB-150, planned battery, UBEC, and illustrative wiring" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
+  <figcaption style="margin-top: 0.5rem;">Assembly view: illustrative arrangement of the mechanical components, controller, power supply, and wiring.</figcaption>
+</figure>
+
+<figure style="margin: 1.5rem 0;">
+  <a href="{{ '/assets/img/minirhex/exploded-visualization.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/exploded-visualization.png' | relative_url }}" alt="Exploded 3D MiniRHex representation separating the chassis, six motors, six C-shaped legs, controller, battery, and power regulator" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
+  <figcaption style="margin-top: 0.5rem;">Exploded view: component locations and assembly relationships for the planned hardware configuration.</figcaption>
 </figure>
 
 ## Original platform reference
