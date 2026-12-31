@@ -5,8 +5,7 @@ permalink: /projects/minirhex-locomotion/
 description: Research based on CMU's open-source MiniRHex platform, including locomotion simulation, hardware prototyping, and physical cooperation.
 track: Robotics research
 importance: 1
-img: /assets/img/minirhex/prototype-assembly.jpg
-img_fit: portrait-lower
+img: /assets/img/minirhex/body-assembly-02.jpeg
 ---
 
 **Biorobotics Lab | Sejong University**
@@ -27,7 +26,7 @@ The ongoing second direction explores how identical legged robots can use on-dem
 
 ## Prototyping and experimental evaluation
 
-The physical prototype is being assembled using the published open-source mechanical models. Hardware integration, experimental methods, and approved research results will be documented as the work progresses.
+The physical prototype's mechanical body has been assembled using the published open-source mechanical models. Subsequent system integration, experimental methods, and approved research results will be documented as the work progresses.
 
 ### 3D Printing & Fabrication
 
@@ -50,6 +49,20 @@ Six DYNAMIXEL actuators were mounted on the 3D-printed chassis and connected to 
 <figure style="margin: 1.5rem 0;">
   <a href="{{ '/assets/img/minirhex/motor-wiring.jpeg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/motor-wiring.jpeg' | relative_url }}" alt="MiniRHex chassis with six numbered DYNAMIXEL motors wired to the OpenRB-150 controller" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
   <figcaption style="margin-top: 0.5rem;">Motor installation and wiring: six actuators integrated with the controller on the printed chassis.</figcaption>
+</figure>
+
+### Mechanical Body Assembly
+
+The printed chassis, C-shaped legs, and six DYNAMIXEL actuators have been mechanically assembled. The photos document the current hardware configuration before functional locomotion testing.
+
+<figure style="margin: 1.5rem 0;">
+  <a href="{{ '/assets/img/minirhex/body-assembly-01.jpeg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/body-assembly-01.jpeg' | relative_url }}" alt="Oblique view of the assembled MiniRHex chassis, C-shaped legs, numbered actuators, wiring, and controller" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
+  <figcaption style="margin-top: 0.5rem;">Assembled body: printed chassis, leg components, six actuators, and controller integration.</figcaption>
+</figure>
+
+<figure style="margin: 1.5rem 0;">
+  <a href="{{ '/assets/img/minirhex/body-assembly-02.jpeg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/minirhex/body-assembly-02.jpeg' | relative_url }}" alt="Landscape view of the MiniRHex body with C-shaped legs, DYNAMIXEL actuators, and bundled wiring" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px;"></a>
+  <figcaption style="margin-top: 0.5rem;">Completed mechanical body assembly, viewed from the side.</figcaption>
 </figure>
 
 ## Original platform reference
